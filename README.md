@@ -11,6 +11,11 @@ main script evaluates full-feature, quality-only, importance-only, QARFS-α
 (0.00–1.00), random, and mutual-information-based 16-feature representations
 under a bounded, model-aware black-box adversarial attack on the
 CSE-CIC-IDS2018 dataset.
+## Reproducing the CSE-CIC-IDS2018 results
+1. code/G34_FINAL_TRUE_CSE_CIC_IDS2018_QARFS.py  – trains and attacks all 13 configurations
+2. code/G36_exact_paired_bootstrap.py           – exact paired bootstrap from results_all_preds/predictions
+3. code/make_fig.py                             – trade-off figure (Figure 2)
+results_all_preds/predictions/ – per-sample predictions (y_eval, clean and adversarial, per configuration and epsilon)
 
 ## Repository contents
 
